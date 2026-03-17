@@ -1,0 +1,16 @@
+[project]
+name = "case-rag-pipeline"
+version = "0.1.0"
+description = "Agentic RAG pipeline for extracting case metadata from court-opinion PDFs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.109.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.package-dir]
+"" = "src"
